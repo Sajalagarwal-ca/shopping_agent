@@ -223,9 +223,13 @@ chroma_store/
 # Environment variables / secrets
 .env
 
+
 # Python cache
 __pycache__/
 *.py[cod]
+#Python files
+build_ppt.py
+
 
 # Virtual environment
 .venv/
